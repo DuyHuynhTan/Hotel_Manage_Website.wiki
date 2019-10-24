@@ -110,3 +110,5 @@ Using laravel Login. Return Json format.( username, email, status, ...)
 **PUT**: `/api/bill/{id}`
 
 **DELETE**: `/api/bill/{id}`
+
+## NOTE: if error when get post put delete, return status + message (example: 403: Forbidden)
