@@ -1,1 +1,112 @@
-Welcome to the Hotel_Manage_Website wiki!
+## User
+Using laravel Login. Return Json format.( username, email, status, ...)
+
+## ROOM TYPE
+**GET**: `/api/room-type` 
+### array[]
+- id: `integer`
+- name: `string`
+- image: `string`
+- price: `integer`
+- idCategory: `integer` (1: Single Room, 2: ... )
+- description: `string`
+
+**GET**: `/api/room-type/{id}` 
+
+**POST**: `/api/room-type`
+- name: `string`
+- idCategory: `string`
+
+**PUT**: `/api/room-type/{id}`
+
+**DELETE**: `/api/room/{id}`
+
+## ROOM
+**GET**: `/api/room` 
+### array[]
+- id: `string`
+- name: `string`
+- idCategory: `string` (1: Single Room, 2: ... )
+- status: `string` (0: empty, 1: booked)
+
+**GET**: `/api/room/{id}` 
+- id: `integer`
+- name: `string`
+- idCategory: `integer` (1: Single Room, 2: ... )
+- status: `integer` (0: empty, 1: booked)
+
+**POST**: /api/room
+- name: `string`
+- idCategory: `integer`
+
+**PUT**: `/api/room/{id}`
+
+**DELETE**: `/api/room/{id}`
+
+## FOOD CATEGORY
+**GET**: `/api/food-category`
+### array[]
+- id: `integer`(1: Main, 2: ...)
+- name: `string`
+
+**GET**: `/api/food-category/{id}`
+
+**POST**: `/api/food-category`
+
+**PUT**: `/api/food-category/{id}`
+
+**DELETE**: `/api/food-category/{id}`
+
+## FOOD 
+**GET**: `/api/food`
+### array[]
+- id: `integer`(1: Main, 2: ...)
+- name: `string`
+- description: `string`
+- price: `integer`
+- idCategory: `integer`
+
+**GET**: `/api/food/{id}`
+
+**POST**: `/api/food`
+
+**PUT**: `/api/food/{id}`
+
+**DELETE**: `/api/food/{id}`
+
+## RESERVATION
+**GET**: `/api/reservation`
+### array[]
+- id: `integer`
+- idRoom: `integer`
+- name: `string`
+- phone: `string`
+- email: `string`
+- DateIn: `datetime`
+- DateOut: `datetime`
+- Note: `string`
+
+
+**GET**: `/api/reservation/{id}`
+
+**POST**: `/api/reservation`
+
+**PUT**: `/api/reservation/{id}`
+
+**DELETE**: `/api/reservation/{id}`
+
+## BILL
+**GET**: `/api/bill`
+### array[]
+- id: `integer`
+- content: `integer`
+- price: `integer`
+- idReservation: `string`
+
+**GET**: `/api/bill/{id}`
+
+**POST**: `/api/bill`
+
+**PUT**: `/api/bill/{id}`
+
+**DELETE**: `/api/bill/{id}`
