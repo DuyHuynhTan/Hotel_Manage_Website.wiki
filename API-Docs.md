@@ -111,4 +111,11 @@ Using laravel Login. Return Json format.( username, email, status, ...)
 
 **DELETE**: `/api/bill/{id}`
 
+## NEWS
+**GET**: `/api/news`
+### array[]
+- id: `integer`
+- content: `string`
+- image: `string`
+
 ## NOTE: if error when CRUD, return status + message (example: 403: Forbidden)
