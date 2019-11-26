@@ -24,26 +24,26 @@ Using laravel Login. Return Json format.( username, email, status, ...)
 **DELETE**: `/api/room/{id}`
 
 ## ROOM
-**GET**: `/api/room` 
+**GET**: `/api/{id-room-type}/room` 
 ### array[]
 - id: `string`
 - name: `string`
 - idCategory: `string` (1: Single Room, 2: ... )
 - status: `string` (0: empty, 1: booked)
 
-**GET**: `/api/room/{id}` 
+**GET**: `/api/{id-room-type}/room/{id}` 
 - id: `integer`
 - name: `string`
 - idCategory: `integer` (1: Single Room, 2: ... )
 - status: `integer` (0: empty, 1: booked)
 
-**POST**: /api/room
+**POST**: /api/{id-room-type}/room
 - name: `string`
 - idCategory: `integer`
 
-**PUT**: `/api/room/{id}`
+**PUT**: `/api/{id-room-type}/room/{id}`
 
-**DELETE**: `/api/room/{id}`
+**DELETE**: `/api/{id-room-type}/room/{id}`
 
 ## FOOD CATEGORY
 **GET**: `/api/food-category`
