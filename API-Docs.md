@@ -10,6 +10,8 @@ Using laravel Login. Return Json format.( username, email, status, ...)
 - price: `integer`
 - idCategory: `integer` (1: Single Room, 2: ... )
 - description: `string`
+- rating: `integer`
+
 
 **GET**: `/api/room-type/{id}` 
 
