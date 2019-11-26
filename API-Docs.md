@@ -86,10 +86,15 @@ Using laravel Login. Return Json format.( username, email, status, ...)
 - dateOut: `datetime`
 - note: `string`
 
-
 **GET**: `/api/reservation/{id}`
 
 **POST**: `/api/reservation`
+
+- phone: `string` or email: `string` (required)
+- dateIn: `datetime` (required)
+- dateOut: `datetime` (required)
+- note: `string` (optional)
+- name: `string` (optional)
 
 **PUT**: `/api/reservation/{id}`
 
